@@ -27,3 +27,7 @@ A **GTFS** a _General Transit Feed Specification_ rövidítése. Lényegében eg
 | **transfers.txt**       | Átszállásokkal kapcsolatos információk                                           |
 | **feed_info.txt**       | A feeddel kapcsolatos egyéb információk                                          |
 
+## Mire jó?
+
+A fenti állományokban található információkat feldolgozva különféle rendszerek képesek menetrendet, útvonaltervet készíteni, de térinformatikai analízisekhez is felhasználhatjuk a GTFS feedeket.
+Ebből is világosan látszik, hogy ezek az állományok gépeknek - pontosabban szoftvereknek - készülnek, nem nekünk embereknek.
