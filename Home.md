@@ -1,4 +1,7 @@
 # A Kaposvári Tömegközlekedési Zrt. GTFS Feedjéről
+_At this moment the Wiki is available only in Hungarian. Sorry for the inconvenience!_
+
+
 [Kaposváron](http://www.kaposvar.hu/) a köztulajdonban lévő [Kaposvári Tömegközlekedési Zrt.](http://ktrt.hu/) lát el tömegközlekedési feladatokat. A hivatalos honlapon [online menetrend](http://kaposbusz.hu/index.php?pg=2&id=%20) és [útvonaltervező](http://kaposbusz.hu/online/online.php?pg=3&&lng=hu) is található, azonban az autóbuszvonalakat, járatokat a cég nem teszi közzé feldolgozható formátumban. Jelen projekttel az a célunk, hogy ezen változtassunk és a mindenkori járatinformációkat, útvonalakat más rendszerek számára feldolgozható formátumban mindenki számára elérhetővé tegyük.
 
 ## Mi az a GTFS?
