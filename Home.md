@@ -25,7 +25,7 @@ A **GTFS** a _General Transit Feed Specification_ rövidítése. Lényegében eg
 | **calendar_dates.txt**  | Kivételeket (_értsd: ünnepnapok_) tartalmazó lista                               |
 | **fare_attributes.txt** | Menetdíjjal kapcsolatos információk                                              |
 | **fare_rules.txt**      | Menetdíj alkalmazásával kapcsolatos információk (zónák, stb.)                    |
-| **shapes.txt**          | Útvonalak térképes ábrázolásával kapcsolatos információk                         |
+| [shapes.txt](//github.com/OPENKaposvar/ktrt-gtfs/wiki/Shapes-állomány)| Útvonalak térképes ábrázolásával kapcsolatos információk |
 | **frequencies.txt**     | Akkor használjuk, ha egy járat bizonyos időközönként jár, nem konkrét időpontban |
 | **transfers.txt**       | Átszállásokkal kapcsolatos információk                                           |
 | **feed_info.txt**       | A feeddel kapcsolatos egyéb információk                                          |
