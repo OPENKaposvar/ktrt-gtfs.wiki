@@ -30,3 +30,15 @@ SH4O1,8,17.788890411243,46.354088017176
 SH4O1,9,17.788859989705,46.354104055234
 SH4O1,10,17.788835145161,46.354124724384
 ```
+
+### Azonosító elnevezése
+
+A `shape_id` egy egyedi azonosító, mellyel hivatkozhatunk egy adott útvonalra a _Feed_-en belül. Azon kívül, hogy egyedinek kell lennie, fontos, hogy könnyen beazonosítható legyen egy adott útvonal. Ezért a következő elnevezési szabályt hoztuk:
+
+> `SH <jid> [O|V] <vnr>`
+>   1   2     3     4
+
+1. Az `SH` előtaggal jelöljük, hogy egy `shape`-elem azonosítójáról van szó
+2. A `jid` a járat azonostója, amelyhez tartozik a `shape`-elem. Egy járathoz több `shape` is rögzíthető!
+3. Ha a harmadik elem `O`, a `shape` az _oda irány_ útvonalát írja le, ha `V` akkor a _vissza irányt_
+4. A `vnr` a variánst jelölő növekvő sorszám. Ha egy járathoz több vonal is tartozik, a variánssal különböztetjük meg őket.
