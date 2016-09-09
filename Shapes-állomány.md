@@ -42,3 +42,13 @@ A `shape_id` egy egyedi azonosító, mellyel hivatkozhatunk egy adott útvonalra
 2. A `jid` a járat azonostója, amelyhez tartozik a `shape`-elem. Egy járathoz több `shape` is rögzíthető!
 3. Ha a harmadik elem `O`, a `shape` az _oda irány_ útvonalát írja le, ha `V` akkor a _vissza irányt_
 4. A `vnr` a variánst jelölő növekvő sorszám. Ha egy járathoz több vonal is tartozik, a variánssal különböztetjük meg őket.
+
+### Néhány példa az azonosítók elnevezésére
+
+> SH12V1
+
+A **12**-es járat _vissza irányának_ első variánsa.
+
+> SH4YO3
+
+A **4Y** járat _oda irányának_ harmadik variánsa.
