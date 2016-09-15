@@ -1,5 +1,3 @@
-# A Shapes állomány
-
 A `shapes.txt` szöveges állomány az egyes állomány útvonalát leíró pontokat tartalmazza (_szélességi fok_, _hosszúsági fok_).
 
 > Ez egy opcionális, de nagyon hasznos állomány
