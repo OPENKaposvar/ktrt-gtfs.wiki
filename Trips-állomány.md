@@ -1,4 +1,4 @@
-A `trips.txt` állományban járatokat sorolunk fel. Rögzítjük, melyik menetrendben szerepel (*őszi/téli* vagy *tavaszi/nyári*), a járat megnevezését (általában a két végállomás nevét tüntetjük fel), irányát, stb.
+A `trips.txt` állományban járatokat sorolunk fel. Minden bejegyzés tartalmazza egy adott járat útvonalát, megnevezését, az útirányt (oda, vagy vissza), útvonalát (lásd [Shapes állományok](/OPENKaposvar/ktrt-gtfs/wiki/Shapes-állomány)) és egyéb jellemzőket.
 
 > Ez az állomány kötelező eleme a Feednek.
 
@@ -59,4 +59,3 @@ Az azonosító egyértelműen azonosítja egy járat útvonalát. Igyekeztünk m
 * Az `M`, 3 karakteres tag a menetrend kódja (pl. `SWE`)
 * Az `I` karakter a járat irányát jelöli (`O` - oda, `V` - vissza irány)
 * Az `S` 5-karakteres tag az adott útvonal `shape_id` azonosítója
-
