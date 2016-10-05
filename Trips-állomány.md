@@ -46,3 +46,17 @@ A `direction_id` dönti el a járat útvonalának irányát. 0 esetén oda irán
 A `shape_id` a `shapes.txt`-ben definiált geometriai útvonal-elemekre hivatkozik, ez a térképes megjelenítéshez szükséges.
 A `weelchair_accessible` mezővel megmondjuk, hogy az adott járat útvonala igénybe vehető-e kerekesszékkel. Kaposváron az összes helyijáratos busz alacsonypadlós és a megállók is megfelelő kialakításúak, ezért mindenhova `1`-et írunk.
 A `bikes_allowed` mezővel azt jelöljük, hogy kerékpár felvihető-e a buszra az adott járat útvonalán. Legjobb tudomásunk szerint erre nincs mód, ezért mindenhova `0`-t írunk (TODO: utána nézni 😄)
+
+## Azonosító elnevezése
+
+Az azonosító egyértelműen azonosítja egy járat útvonalát. Igyekeztünk minden releváns információt elhelyezni az egyedi azonosítóban, mely a következőképpen épül fel:
+
+> JJJMMMISSSSS
+
+### Magyarázat
+
+* Az első, `J` tag - mely 1-3 karakter hosszúságú lehet - a járatot azonosítja (pl. `1`, vagy `18Y`)
+* Az `M`, 3 karakteres tag a menetrend kódja (pl. `SWE`)
+* Az `I` karakter a járat irányát jelöli (`O` - oda, `V` - vissza irány)
+* Az `S` 5-karakteres tag az adott útvonal `shape_id` azonosítója
+
